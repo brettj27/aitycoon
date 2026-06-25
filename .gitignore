@@ -2,8 +2,21 @@
 #
 # gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
 
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
 ## User settings
 xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+## Build output
+build/
+DerivedData/
+*.moved-aside
 
 ## Obj-C/Swift specific
 *.hmap
@@ -30,6 +43,9 @@ playground.xcworkspace
 # .swiftpm
 
 .build/
+.swiftpm/configuration/registries.json
+.swiftpm/configuration/security.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
 
 # CocoaPods
 #
@@ -60,3 +76,11 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

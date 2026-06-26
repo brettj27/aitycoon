@@ -1,1 +1,1 @@
-# aitycoon
+# AI Tycoon Project

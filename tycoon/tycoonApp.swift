@@ -11,7 +11,7 @@ import SwiftUI
 struct tycoonApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            GameView()
         }
     }
 }

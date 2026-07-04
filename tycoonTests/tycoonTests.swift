@@ -17,7 +17,8 @@ struct tycoonTests {
 
         #expect(state.cash == 500)
         #expect(state.companyName == "Dorm Room Labs")
-        #expect(state.companyStage == .dormRoom)
+        #expect(state.currentStageIndex == 0)
+        #expect(state.unlockedStageIndex == 0)
     }
 
     @MainActor
